@@ -1,0 +1,2285 @@
+{
+  "schema_version": 1,
+  "indicator_id": "trade_headline",
+  "name_cn": "进出口快讯（美元计出口、进口、贸易差额）",
+  "unit": "千美元 / %",
+  "frequency": "monthly",
+  "generated_at": "2026-12-12T15:26:38+08:00",
+  "sources": [
+    "akshare:macro_china_hgjck",
+    "akshare:macro_china_trade_balance"
+  ],
+  "latest_url": null,
+  "points": [
+    {
+      "ref_period": "2008-01",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 19480145.0,
+      "import": 90174463.0,
+      "import_yoy": 27.6,
+      "level": 109654608.0,
+      "yoy": 26.7
+    },
+    {
+      "ref_period": "2008-02",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 8554663.0,
+      "import": 78813133.0,
+      "import_yoy": 35.1,
+      "level": 87367796.0,
+      "yoy": 6.5
+    },
+    {
+      "ref_period": "2008-03",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 13406749.0,
+      "import": 95556142.0,
+      "import_yoy": 24.6,
+      "level": 108962891.0,
+      "yoy": 30.6
+    },
+    {
+      "ref_period": "2008-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 16677348.0,
+      "import": 102029338.0,
+      "import_yoy": 26.3,
+      "level": 118706686.0,
+      "yoy": 21.8
+    },
+    {
+      "ref_period": "2008-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 20209970.0,
+      "import": 100286521.0,
+      "import_yoy": 40.0,
+      "level": 120496491.0,
+      "yoy": 28.1
+    },
+    {
+      "ref_period": "2008-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 21352813.0,
+      "import": 100179936.0,
+      "import_yoy": 31.0,
+      "level": 121532749.0,
+      "yoy": 17.6
+    },
+    {
+      "ref_period": "2008-07",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 25277899.0,
+      "import": 111397147.0,
+      "import_yoy": 33.7,
+      "level": 136675046.0,
+      "yoy": 26.9
+    },
+    {
+      "ref_period": "2008-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 28694182.0,
+      "import": 106178493.0,
+      "import_yoy": 23.1,
+      "level": 134872675.0,
+      "yoy": 21.1
+    },
+    {
+      "ref_period": "2008-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 29370136.0,
+      "import": 107065274.0,
+      "import_yoy": 21.3,
+      "level": 136435410.0,
+      "yoy": 21.5
+    },
+    {
+      "ref_period": "2008-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 35239299.0,
+      "import": 93087686.0,
+      "import_yoy": 15.6,
+      "level": 128326985.0,
+      "yoy": 19.2
+    },
+    {
+      "ref_period": "2008-11",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 40089815.0,
+      "import": 74897470.0,
+      "import_yoy": -17.9,
+      "level": 114987285.0,
+      "yoy": -2.2
+    },
+    {
+      "ref_period": "2008-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 38980033.0,
+      "import": 72177186.0,
+      "import_yoy": -21.3,
+      "level": 111157219.0,
+      "yoy": -2.8
+    },
+    {
+      "ref_period": "2009-01",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 39109336.0,
+      "import": 51344264.0,
+      "import_yoy": -43.1,
+      "level": 90453600.0,
+      "yoy": -17.5
+    },
+    {
+      "ref_period": "2009-02",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 4840991.0,
+      "import": 60053658.0,
+      "import_yoy": -24.1,
+      "level": 64894649.0,
+      "yoy": -25.7
+    },
+    {
+      "ref_period": "2009-03",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 18561423.0,
+      "import": 71729112.0,
+      "import_yoy": -25.1,
+      "level": 90290535.0,
+      "yoy": -17.1
+    },
+    {
+      "ref_period": "2009-04",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 13135035.0,
+      "import": 78799687.0,
+      "import_yoy": -23.0,
+      "level": 91934722.0,
+      "yoy": -22.6
+    },
+    {
+      "ref_period": "2009-05",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 13388530.0,
+      "import": 75369356.0,
+      "import_yoy": -25.2,
+      "level": 88757886.0,
+      "yoy": -26.4
+    },
+    {
+      "ref_period": "2009-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 8249351.0,
+      "import": 87159436.0,
+      "import_yoy": -13.2,
+      "level": 95408787.0,
+      "yoy": -21.4
+    },
+    {
+      "ref_period": "2009-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 10629661.0,
+      "import": 94790583.0,
+      "import_yoy": -14.9,
+      "level": 105420244.0,
+      "yoy": -23.0
+    },
+    {
+      "ref_period": "2009-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 15711775.0,
+      "import": 87995234.0,
+      "import_yoy": -17.0,
+      "level": 103707009.0,
+      "yoy": -23.4
+    },
+    {
+      "ref_period": "2009-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 12932069.0,
+      "import": 103005871.0,
+      "import_yoy": -3.5,
+      "level": 115937940.0,
+      "yoy": -15.2
+    },
+    {
+      "ref_period": "2009-10",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 23987634.0,
+      "import": 86774749.0,
+      "import_yoy": -6.4,
+      "level": 110762383.0,
+      "yoy": -13.8
+    },
+    {
+      "ref_period": "2009-11",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 19092998.0,
+      "import": 94560431.0,
+      "import_yoy": 26.7,
+      "level": 113653429.0,
+      "yoy": -1.2
+    },
+    {
+      "ref_period": "2009-12",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 18430168.0,
+      "import": 112293713.0,
+      "import_yoy": 55.9,
+      "level": 130723881.0,
+      "yoy": 17.7
+    },
+    {
+      "ref_period": "2010-01",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 14168252.0,
+      "import": 95307047.0,
+      "import_yoy": 85.5,
+      "level": 109475299.0,
+      "yoy": 21.0
+    },
+    {
+      "ref_period": "2010-02",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 7612188.0,
+      "import": 86910412.0,
+      "import_yoy": 44.7,
+      "level": 94522600.0,
+      "yoy": 45.7
+    },
+    {
+      "ref_period": "2010-03",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": -7236299.0,
+      "import": 119348092.0,
+      "import_yoy": 66.0,
+      "level": 112111793.0,
+      "yoy": 24.3
+    },
+    {
+      "ref_period": "2010-04",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 1681204.0,
+      "import": 118239462.0,
+      "import_yoy": 49.7,
+      "level": 119920666.0,
+      "yoy": 30.5
+    },
+    {
+      "ref_period": "2010-05",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 19532914.0,
+      "import": 112227749.0,
+      "import_yoy": 48.3,
+      "level": 131760663.0,
+      "yoy": 48.5
+    },
+    {
+      "ref_period": "2010-06",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 20021852.0,
+      "import": 117373726.0,
+      "import_yoy": 34.1,
+      "level": 137395578.0,
+      "yoy": 43.9
+    },
+    {
+      "ref_period": "2010-07",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 28730388.0,
+      "import": 116788934.0,
+      "import_yoy": 22.7,
+      "level": 145519322.0,
+      "yoy": 38.1
+    },
+    {
+      "ref_period": "2010-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 20036078.0,
+      "import": 119266152.0,
+      "import_yoy": 35.2,
+      "level": 139302230.0,
+      "yoy": 34.4
+    },
+    {
+      "ref_period": "2010-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 16873693.0,
+      "import": 128111592.0,
+      "import_yoy": 24.1,
+      "level": 144985285.0,
+      "yoy": 25.1
+    },
+    {
+      "ref_period": "2010-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 27148311.0,
+      "import": 108832873.0,
+      "import_yoy": 25.3,
+      "level": 135981184.0,
+      "yoy": 22.9
+    },
+    {
+      "ref_period": "2010-11",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 22889817.0,
+      "import": 130435945.0,
+      "import_yoy": 37.7,
+      "level": 153325762.0,
+      "yoy": 34.9
+    },
+    {
+      "ref_period": "2010-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 13079208.0,
+      "import": 141069687.0,
+      "import_yoy": 25.6,
+      "level": 154148895.0,
+      "yoy": 17.9
+    },
+    {
+      "ref_period": "2011-01",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 6460941.0,
+      "import": 144273210.0,
+      "import_yoy": 51.0,
+      "level": 150734151.0,
+      "yoy": 37.7
+    },
+    {
+      "ref_period": "2011-02",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": -7306100.0,
+      "import": 104042224.0,
+      "import_yoy": 19.4,
+      "level": 96736124.0,
+      "yoy": 2.4
+    },
+    {
+      "ref_period": "2011-03",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": false,
+      "balance": 138763.0,
+      "import": 152060308.0,
+      "import_yoy": 27.3,
+      "level": 152199071.0,
+      "yoy": 35.8
+    },
+    {
+      "ref_period": "2011-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 11423165.0,
+      "import": 144263081.0,
+      "import_yoy": 21.8,
+      "level": 155686246.0,
+      "yoy": 29.9
+    },
+    {
+      "ref_period": "2011-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 13046384.0,
+      "import": 144110807.0,
+      "import_yoy": 28.4,
+      "level": 157157191.0,
+      "yoy": 19.4
+    },
+    {
+      "ref_period": "2011-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 22272575.0,
+      "import": 139708198.0,
+      "import_yoy": 19.3,
+      "level": 161980773.0,
+      "yoy": 17.9
+    },
+    {
+      "ref_period": "2011-07",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 31483609.0,
+      "import": 143644427.0,
+      "import_yoy": 22.9,
+      "level": 175128036.0,
+      "yoy": 20.4
+    },
+    {
+      "ref_period": "2011-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 17758958.0,
+      "import": 155556739.0,
+      "import_yoy": 30.2,
+      "level": 173315697.0,
+      "yoy": 24.5
+    },
+    {
+      "ref_period": "2011-09",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 14513932.0,
+      "import": 155159080.0,
+      "import_yoy": 20.9,
+      "level": 169673012.0,
+      "yoy": 17.1
+    },
+    {
+      "ref_period": "2011-10",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 17033074.0,
+      "import": 140457698.0,
+      "import_yoy": 28.7,
+      "level": 157490772.0,
+      "yoy": 15.9
+    },
+    {
+      "ref_period": "2011-11",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 14528128.0,
+      "import": 159935995.0,
+      "import_yoy": 22.1,
+      "level": 174464123.0,
+      "yoy": 13.8
+    },
+    {
+      "ref_period": "2011-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 16519919.0,
+      "import": 158197732.0,
+      "import_yoy": 11.8,
+      "level": 174717651.0,
+      "yoy": 13.4
+    },
+    {
+      "ref_period": "2012-01",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 27277886.0,
+      "import": 122661227.0,
+      "import_yoy": -15.3,
+      "level": 149939113.0,
+      "yoy": -0.5
+    },
+    {
+      "ref_period": "2012-02",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": -31483321.0,
+      "import": 145954014.0,
+      "import_yoy": 39.6,
+      "level": 114470693.0,
+      "yoy": 18.4
+    },
+    {
+      "ref_period": "2012-03",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 5347301.0,
+      "import": 160310799.0,
+      "import_yoy": 5.3,
+      "level": 165658100.0,
+      "yoy": 8.9
+    },
+    {
+      "ref_period": "2012-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 18425850.0,
+      "import": 144825862.0,
+      "import_yoy": 0.3,
+      "level": 163251712.0,
+      "yoy": 4.9
+    },
+    {
+      "ref_period": "2012-05",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 18699322.0,
+      "import": 162441440.0,
+      "import_yoy": 12.7,
+      "level": 181140762.0,
+      "yoy": 15.3
+    },
+    {
+      "ref_period": "2012-06",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 31722105.0,
+      "import": 148482365.0,
+      "import_yoy": 6.3,
+      "level": 180204470.0,
+      "yoy": 11.3
+    },
+    {
+      "ref_period": "2012-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 25146735.0,
+      "import": 151793278.0,
+      "import_yoy": 4.7,
+      "level": 176940013.0,
+      "yoy": 1.0
+    },
+    {
+      "ref_period": "2012-08",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 26660527.0,
+      "import": 151312770.0,
+      "import_yoy": -2.6,
+      "level": 177973297.0,
+      "yoy": 2.7
+    },
+    {
+      "ref_period": "2012-09",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 27669029.0,
+      "import": 158680480.0,
+      "import_yoy": 2.4,
+      "level": 186349509.0,
+      "yoy": 9.9
+    },
+    {
+      "ref_period": "2012-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 31992491.0,
+      "import": 143578611.0,
+      "import_yoy": 2.4,
+      "level": 175571102.0,
+      "yoy": 11.6
+    },
+    {
+      "ref_period": "2012-11",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 19633275.0,
+      "import": 159747492.0,
+      "import_yoy": 0.0,
+      "level": 179380767.0,
+      "yoy": 2.9
+    },
+    {
+      "ref_period": "2012-12",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 31618437.0,
+      "import": 167611245.0,
+      "import_yoy": 6.0,
+      "level": 199229682.0,
+      "yoy": 14.1
+    },
+    {
+      "ref_period": "2013-01",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 28090000.0,
+      "import": 159198000.0,
+      "import_yoy": 28.8,
+      "level": 187288000.0,
+      "yoy": 25.0
+    },
+    {
+      "ref_period": "2013-02",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 14882000.0,
+      "import": 124422000.0,
+      "import_yoy": -15.2,
+      "level": 139304000.0,
+      "yoy": 21.8
+    },
+    {
+      "ref_period": "2013-03",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": -906000.0,
+      "import": 183008000.0,
+      "import_yoy": 14.1,
+      "level": 182102000.0,
+      "yoy": 10.0
+    },
+    {
+      "ref_period": "2013-04",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 18362000.0,
+      "import": 168569000.0,
+      "import_yoy": 16.8,
+      "level": 186931000.0,
+      "yoy": 14.7
+    },
+    {
+      "ref_period": "2013-05",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 20659000.0,
+      "import": 162021000.0,
+      "import_yoy": -0.3,
+      "level": 182680000.0,
+      "yoy": 1.0
+    },
+    {
+      "ref_period": "2013-06",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 27267000.0,
+      "import": 146968000.0,
+      "import_yoy": -0.7,
+      "level": 174235000.0,
+      "yoy": -3.1
+    },
+    {
+      "ref_period": "2013-07",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 17758000.0,
+      "import": 168157000.0,
+      "import_yoy": 10.9,
+      "level": 185915000.0,
+      "yoy": 5.1
+    },
+    {
+      "ref_period": "2013-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 28134000.0,
+      "import": 162359000.0,
+      "import_yoy": 7.0,
+      "level": 190493000.0,
+      "yoy": 7.2
+    },
+    {
+      "ref_period": "2013-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 15206504.0,
+      "import": 170438179.0,
+      "import_yoy": 7.4,
+      "level": 185644683.0,
+      "yoy": -0.3
+    },
+    {
+      "ref_period": "2013-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 31106712.0,
+      "import": 154298864.0,
+      "import_yoy": 7.6,
+      "level": 185405576.0,
+      "yoy": 5.6
+    },
+    {
+      "ref_period": "2013-11",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 33800918.0,
+      "import": 168403885.0,
+      "import_yoy": 5.3,
+      "level": 202204803.0,
+      "yoy": 12.7
+    },
+    {
+      "ref_period": "2013-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 25640850.0,
+      "import": 182101573.0,
+      "import_yoy": 8.3,
+      "level": 207742423.0,
+      "yoy": 4.3
+    },
+    {
+      "ref_period": "2014-01",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 31869303.0,
+      "import": 175262820.0,
+      "import_yoy": 9.8,
+      "level": 207132123.0,
+      "yoy": 10.5
+    },
+    {
+      "ref_period": "2014-02",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": -22988794.0,
+      "import": 137082488.0,
+      "import_yoy": 9.7,
+      "level": 114093694.0,
+      "yoy": -18.1
+    },
+    {
+      "ref_period": "2014-03",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 7705527.0,
+      "import": 162404693.0,
+      "import_yoy": -11.5,
+      "level": 170110220.0,
+      "yoy": -6.6
+    },
+    {
+      "ref_period": "2014-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 18454765.0,
+      "import": 170085931.0,
+      "import_yoy": 0.7,
+      "level": 188540696.0,
+      "yoy": 0.8
+    },
+    {
+      "ref_period": "2014-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 35921723.0,
+      "import": 159551189.0,
+      "import_yoy": -1.7,
+      "level": 195472912.0,
+      "yoy": 7.1
+    },
+    {
+      "ref_period": "2014-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 31564696.0,
+      "import": 155223841.0,
+      "import_yoy": 5.3,
+      "level": 186788537.0,
+      "yoy": 7.2
+    },
+    {
+      "ref_period": "2014-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 47300551.0,
+      "import": 165590512.0,
+      "import_yoy": -1.7,
+      "level": 212891063.0,
+      "yoy": 14.4
+    },
+    {
+      "ref_period": "2014-08",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 49836476.0,
+      "import": 158629387.0,
+      "import_yoy": -2.4,
+      "level": 208465863.0,
+      "yoy": 9.4
+    },
+    {
+      "ref_period": "2014-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 30963354.0,
+      "import": 182724108.0,
+      "import_yoy": 6.9,
+      "level": 213687462.0,
+      "yoy": 15.3
+    },
+    {
+      "ref_period": "2014-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 45405487.0,
+      "import": 161461228.0,
+      "import_yoy": 4.4,
+      "level": 206866715.0,
+      "yoy": 11.6
+    },
+    {
+      "ref_period": "2014-11",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 54476378.0,
+      "import": 157186291.0,
+      "import_yoy": -6.8,
+      "level": 211662669.0,
+      "yoy": 4.7
+    },
+    {
+      "ref_period": "2014-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 49611875.0,
+      "import": 177900669.0,
+      "import_yoy": -2.4,
+      "level": 227512544.0,
+      "yoy": 9.7
+    },
+    {
+      "ref_period": "2015-01",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 60031885.0,
+      "import": 140226150.0,
+      "import_yoy": -19.7,
+      "level": 200258035.0,
+      "yoy": -3.5
+    },
+    {
+      "ref_period": "2015-02",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 60618996.0,
+      "import": 108571550.0,
+      "import_yoy": -20.5,
+      "level": 169190546.0,
+      "yoy": 48.2
+    },
+    {
+      "ref_period": "2015-03",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 3081216.0,
+      "import": 141487341.0,
+      "import_yoy": -12.5,
+      "level": 144568557.0,
+      "yoy": -15.1
+    },
+    {
+      "ref_period": "2015-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 34134481.0,
+      "import": 142196335.0,
+      "import_yoy": -16.0,
+      "level": 176330816.0,
+      "yoy": -6.6
+    },
+    {
+      "ref_period": "2015-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 58867422.0,
+      "import": 131190146.0,
+      "import_yoy": -17.3,
+      "level": 190057568.0,
+      "yoy": -3.4
+    },
+    {
+      "ref_period": "2015-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 46538778.0,
+      "import": 145436663.0,
+      "import_yoy": -6.7,
+      "level": 191975441.0,
+      "yoy": 1.5
+    },
+    {
+      "ref_period": "2015-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 43024946.0,
+      "import": 152071574.0,
+      "import_yoy": -8.4,
+      "level": 195096520.0,
+      "yoy": -9.2
+    },
+    {
+      "ref_period": "2015-08",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 60239719.0,
+      "import": 136628528.0,
+      "import_yoy": -13.7,
+      "level": 196868247.0,
+      "yoy": -5.8
+    },
+    {
+      "ref_period": "2015-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 60341879.0,
+      "import": 145212712.0,
+      "import_yoy": -20.2,
+      "level": 205554591.0,
+      "yoy": -3.9
+    },
+    {
+      "ref_period": "2015-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 61643390.0,
+      "import": 130752399.0,
+      "import_yoy": -18.6,
+      "level": 192395789.0,
+      "yoy": -7.0
+    },
+    {
+      "ref_period": "2015-11",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 53744813.0,
+      "import": 142718411.0,
+      "import_yoy": -8.8,
+      "level": 196463224.0,
+      "yoy": -7.0
+    },
+    {
+      "ref_period": "2015-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 59389164.0,
+      "import": 164294338.0,
+      "import_yoy": -7.4,
+      "level": 223683502.0,
+      "yoy": -1.6
+    },
+    {
+      "ref_period": "2016-01",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 63286844.0,
+      "import": 113898862.0,
+      "import_yoy": -19.9,
+      "level": 177185706.0,
+      "yoy": -15.2
+    },
+    {
+      "ref_period": "2016-02",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 32592484.0,
+      "import": 93552261.0,
+      "import_yoy": -13.7,
+      "level": 126144745.0,
+      "yoy": -28.0
+    },
+    {
+      "ref_period": "2016-03",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 29856925.0,
+      "import": 130956404.0,
+      "import_yoy": -8.1,
+      "level": 160813329.0,
+      "yoy": 7.5
+    },
+    {
+      "ref_period": "2016-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 45557603.0,
+      "import": 127200204.0,
+      "import_yoy": -11.1,
+      "level": 172757807.0,
+      "yoy": -5.3
+    },
+    {
+      "ref_period": "2016-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 49975506.0,
+      "import": 131083858.0,
+      "import_yoy": -0.5,
+      "level": 181059364.0,
+      "yoy": -6.9
+    },
+    {
+      "ref_period": "2016-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 47908887.0,
+      "import": 132275084.0,
+      "import_yoy": -9.0,
+      "level": 180183971.0,
+      "yoy": -6.8
+    },
+    {
+      "ref_period": "2016-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 50227359.0,
+      "import": 132414757.0,
+      "import_yoy": -12.5,
+      "level": 182642116.0,
+      "yoy": -6.5
+    },
+    {
+      "ref_period": "2016-08",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 52049546.0,
+      "import": 138542766.0,
+      "import_yoy": 1.7,
+      "level": 190592312.0,
+      "yoy": -3.8
+    },
+    {
+      "ref_period": "2016-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 41977662.0,
+      "import": 142520352.0,
+      "import_yoy": -1.6,
+      "level": 184498014.0,
+      "yoy": -10.4
+    },
+    {
+      "ref_period": "2016-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 48764390.0,
+      "import": 129102640.0,
+      "import_yoy": -1.6,
+      "level": 177867030.0,
+      "yoy": -7.9
+    },
+    {
+      "ref_period": "2016-11",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 44229654.0,
+      "import": 149316792.0,
+      "import_yoy": 5.5,
+      "level": 193546446.0,
+      "yoy": -1.5
+    },
+    {
+      "ref_period": "2016-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 40708425.0,
+      "import": 168595955.0,
+      "import_yoy": 3.1,
+      "level": 209304380.0,
+      "yoy": -6.2
+    },
+    {
+      "ref_period": "2017-01",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 51343169.0,
+      "import": 131409245.0,
+      "import_yoy": 17.0,
+      "level": 182752414.0,
+      "yoy": 6.6
+    },
+    {
+      "ref_period": "2017-02",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": -9147680.0,
+      "import": 129226647.0,
+      "import_yoy": 38.7,
+      "level": 120078967.0,
+      "yoy": -2.4
+    },
+    {
+      "ref_period": "2017-03",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 23916415.0,
+      "import": 156684253.0,
+      "import_yoy": 20.2,
+      "level": 180600668.0,
+      "yoy": 15.4
+    },
+    {
+      "ref_period": "2017-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 38032631.0,
+      "import": 141955685.0,
+      "import_yoy": 11.4,
+      "level": 179988316.0,
+      "yoy": 6.5
+    },
+    {
+      "ref_period": "2017-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 40793925.0,
+      "import": 150220190.0,
+      "import_yoy": 14.0,
+      "level": 191014115.0,
+      "yoy": 7.6
+    },
+    {
+      "ref_period": "2017-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 42752564.0,
+      "import": 153838330.0,
+      "import_yoy": 16.9,
+      "level": 196590894.0,
+      "yoy": 10.3
+    },
+    {
+      "ref_period": "2017-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 46724856.0,
+      "import": 146876295.0,
+      "import_yoy": 11.1,
+      "level": 193601151.0,
+      "yoy": 6.4
+    },
+    {
+      "ref_period": "2017-08",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 41919269.0,
+      "import": 157423163.0,
+      "import_yoy": 13.4,
+      "level": 199342432.0,
+      "yoy": 4.9
+    },
+    {
+      "ref_period": "2017-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 28605466.0,
+      "import": 169625750.0,
+      "import_yoy": 18.8,
+      "level": 198231216.0,
+      "yoy": 7.9
+    },
+    {
+      "ref_period": "2017-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 38185045.0,
+      "import": 150794685.0,
+      "import_yoy": 17.1,
+      "level": 188979730.0,
+      "yoy": 6.3
+    },
+    {
+      "ref_period": "2017-11",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 40214072.0,
+      "import": 177167943.0,
+      "import_yoy": 17.6,
+      "level": 217382015.0,
+      "yoy": 11.5
+    },
+    {
+      "ref_period": "2017-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 54684690.0,
+      "import": 177111682.0,
+      "import_yoy": 4.5,
+      "level": 231796372.0,
+      "yoy": 10.9
+    },
+    {
+      "ref_period": "2018-01",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 20349123.0,
+      "import": 180142312.0,
+      "import_yoy": 37.6,
+      "level": 200491435.0,
+      "yoy": 10.7
+    },
+    {
+      "ref_period": "2018-02",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 33751599.0,
+      "import": 137864792.0,
+      "import_yoy": 6.6,
+      "level": 171616391.0,
+      "yoy": 43.6
+    },
+    {
+      "ref_period": "2018-03",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": -4982777.0,
+      "import": 179104260.0,
+      "import_yoy": 14.8,
+      "level": 174121483.0,
+      "yoy": -3.0
+    },
+    {
+      "ref_period": "2018-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 28382128.0,
+      "import": 171653187.0,
+      "import_yoy": 22.2,
+      "level": 200035315.0,
+      "yoy": 11.9
+    },
+    {
+      "ref_period": "2018-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 24921549.0,
+      "import": 187947777.0,
+      "import_yoy": 26.2,
+      "level": 212869326.0,
+      "yoy": 11.9
+    },
+    {
+      "ref_period": "2018-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 41469870.0,
+      "import": 175127271.0,
+      "import_yoy": 13.8,
+      "level": 216597141.0,
+      "yoy": 10.7
+    },
+    {
+      "ref_period": "2018-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 28049768.0,
+      "import": 187515616.0,
+      "import_yoy": 27.0,
+      "level": 215565384.0,
+      "yoy": 11.6
+    },
+    {
+      "ref_period": "2018-08",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 27886425.0,
+      "import": 189485783.0,
+      "import_yoy": 20.7,
+      "level": 217372208.0,
+      "yoy": 9.6
+    },
+    {
+      "ref_period": "2018-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 31702380.0,
+      "import": 194984435.0,
+      "import_yoy": 14.3,
+      "level": 226686815.0,
+      "yoy": 13.9
+    },
+    {
+      "ref_period": "2018-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 34908456.0,
+      "import": 182374979.0,
+      "import_yoy": 20.3,
+      "level": 217283435.0,
+      "yoy": 14.3
+    },
+    {
+      "ref_period": "2018-11",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 44704997.0,
+      "import": 182740526.0,
+      "import_yoy": 2.9,
+      "level": 227445523.0,
+      "yoy": 3.9
+    },
+    {
+      "ref_period": "2018-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 57055555.0,
+      "import": 164193569.0,
+      "import_yoy": -7.6,
+      "level": 221249124.0,
+      "yoy": -4.4
+    },
+    {
+      "ref_period": "2019-01",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 38338457.4,
+      "import": 179669676.1,
+      "import_yoy": -0.9,
+      "level": 218008133.5,
+      "yoy": 9.3
+    },
+    {
+      "ref_period": "2019-02",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 2829595.3,
+      "import": 132371034.7,
+      "import_yoy": -4.4,
+      "level": 135200630.0,
+      "yoy": -20.7
+    },
+    {
+      "ref_period": "2019-03",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 32250063.6,
+      "import": 165984372.0,
+      "import_yoy": -7.2,
+      "level": 198234435.6,
+      "yoy": 14.0
+    },
+    {
+      "ref_period": "2019-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 13958596.7,
+      "import": 179647719.0,
+      "import_yoy": 4.5,
+      "level": 193606315.7,
+      "yoy": -2.7
+    },
+    {
+      "ref_period": "2019-05",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 41144505.2,
+      "import": 172773252.9,
+      "import_yoy": -8.2,
+      "level": 213917758.1,
+      "yoy": 1.1
+    },
+    {
+      "ref_period": "2019-06",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 49649049.0,
+      "import": 162816660.9,
+      "import_yoy": -6.8,
+      "level": 212465709.9,
+      "yoy": -1.5
+    },
+    {
+      "ref_period": "2019-07",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 44014525.4,
+      "import": 177757872.1,
+      "import_yoy": -4.9,
+      "level": 221772397.5,
+      "yoy": 3.4
+    },
+    {
+      "ref_period": "2019-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 34716129.9,
+      "import": 180157156.9,
+      "import_yoy": -5.5,
+      "level": 214873286.8,
+      "yoy": -1.0
+    },
+    {
+      "ref_period": "2019-09",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 39078352.1,
+      "import": 179136522.2,
+      "import_yoy": -8.2,
+      "level": 218214874.3,
+      "yoy": -3.2
+    },
+    {
+      "ref_period": "2019-10",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 42307979.9,
+      "import": 170670619.6,
+      "import_yoy": -6.2,
+      "level": 212978599.5,
+      "yoy": -0.8
+    },
+    {
+      "ref_period": "2019-11",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 37070980.2,
+      "import": 184266453.8,
+      "import_yoy": 0.8,
+      "level": 221337434.0,
+      "yoy": -1.3
+    },
+    {
+      "ref_period": "2019-12",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 47247734.1,
+      "import": 191390349.1,
+      "import_yoy": 16.5,
+      "level": 238638083.2,
+      "yoy": 7.9
+    },
+    {
+      "ref_period": "2020-01",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 54689751.169,
+      "import": 156901124.425,
+      "import_yoy": -12.7,
+      "level": 211590875.594,
+      "yoy": -2.9
+    },
+    {
+      "ref_period": "2020-02",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": -62119304.771,
+      "import": 142499591.165,
+      "import_yoy": 7.7,
+      "level": 80380286.394,
+      "yoy": -40.6
+    },
+    {
+      "ref_period": "2020-03",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 19933170.93,
+      "import": 165213107.564,
+      "import_yoy": -1.3,
+      "level": 185146278.494,
+      "yoy": -6.9
+    },
+    {
+      "ref_period": "2020-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 45333066.245,
+      "import": 154900580.182,
+      "import_yoy": -14.4,
+      "level": 200233646.427,
+      "yoy": 3.1
+    },
+    {
+      "ref_period": "2020-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 62926078.617,
+      "import": 143886746.02,
+      "import_yoy": -16.7,
+      "level": 206812824.637,
+      "yoy": -3.5
+    },
+    {
+      "ref_period": "2020-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 46421195.753,
+      "import": 167152977.832,
+      "import_yoy": 2.3,
+      "level": 213574173.585,
+      "yoy": 0.2
+    },
+    {
+      "ref_period": "2020-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 62329405.241,
+      "import": 175301873.702,
+      "import_yoy": -1.6,
+      "level": 237631278.943,
+      "yoy": 6.8
+    },
+    {
+      "ref_period": "2020-08",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 58925386.841,
+      "import": 176333799.428,
+      "import_yoy": -2.3,
+      "level": 235259186.269,
+      "yoy": 9.1
+    },
+    {
+      "ref_period": "2020-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 36998627.59,
+      "import": 202759047.469,
+      "import_yoy": 12.7,
+      "level": 239757675.059,
+      "yoy": 9.4
+    },
+    {
+      "ref_period": "2020-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 58443136.587,
+      "import": 178739424.744,
+      "import_yoy": 4.4,
+      "level": 237182561.331,
+      "yoy": 10.9
+    },
+    {
+      "ref_period": "2020-11",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 75401035.169,
+      "import": 192673058.157,
+      "import_yoy": 3.9,
+      "level": 268074093.326,
+      "yoy": 20.6
+    },
+    {
+      "ref_period": "2020-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 78173771.568,
+      "import": 203753954.76,
+      "import_yoy": 6.5,
+      "level": 281927726.328,
+      "yoy": 18.1
+    },
+    {
+      "ref_period": "2021-01",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 61407019.715,
+      "import": 201975186.584,
+      "import_yoy": 28.7,
+      "level": 263382206.299,
+      "yoy": 24.6
+    },
+    {
+      "ref_period": "2021-02",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 35007050.523,
+      "import": 169377988.328,
+      "import_yoy": 18.9,
+      "level": 204385038.851,
+      "yoy": 154.9
+    },
+    {
+      "ref_period": "2021-03",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 11551542.564,
+      "import": 228991508.949,
+      "import_yoy": 39.1,
+      "level": 240543051.513,
+      "yoy": 30.6
+    },
+    {
+      "ref_period": "2021-04",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 40472520.935,
+      "import": 222618757.429,
+      "import_yoy": 44.0,
+      "level": 263091278.364,
+      "yoy": 32.1
+    },
+    {
+      "ref_period": "2021-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 44846492.749,
+      "import": 218382768.9,
+      "import_yoy": 52.0,
+      "level": 263229261.649,
+      "yoy": 27.7
+    },
+    {
+      "ref_period": "2021-06",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 49438800.847,
+      "import": 230865446.027,
+      "import_yoy": 37.1,
+      "level": 280304246.874,
+      "yoy": 32.1
+    },
+    {
+      "ref_period": "2021-07",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 54839534.01,
+      "import": 226438840.556,
+      "import_yoy": 28.2,
+      "level": 281278374.566,
+      "yoy": 19.2
+    },
+    {
+      "ref_period": "2021-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 58445203.906,
+      "import": 234726151.146,
+      "import_yoy": 32.7,
+      "level": 293171355.052,
+      "yoy": 25.4
+    },
+    {
+      "ref_period": "2021-09",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 67536615.628,
+      "import": 237162126.359,
+      "import_yoy": 17.2,
+      "level": 304698741.987,
+      "yoy": 28.0
+    },
+    {
+      "ref_period": "2021-10",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 84405558.06,
+      "import": 214714423.709,
+      "import_yoy": 20.4,
+      "level": 299119981.769,
+      "yoy": 26.9
+    },
+    {
+      "ref_period": "2021-11",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 71265068.75,
+      "import": 253012219.015,
+      "import_yoy": 31.4,
+      "level": 324277287.765,
+      "yoy": 21.7
+    },
+    {
+      "ref_period": "2021-12",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 93208126.243,
+      "import": 246454139.93,
+      "import_yoy": 19.5,
+      "level": 339662266.173,
+      "yoy": 20.9
+    },
+    {
+      "ref_period": "2022-01",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": false,
+      "balance": 79305509.172,
+      "import": 243971523.114,
+      "import_yoy": 21.0,
+      "level": 323277032.286,
+      "yoy": 24.0
+    },
+    {
+      "ref_period": "2022-02",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 26175813.711,
+      "import": 188620186.845,
+      "import_yoy": 11.7,
+      "level": 214796000.556,
+      "yoy": 6.0
+    },
+    {
+      "ref_period": "2022-03",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": false,
+      "balance": 42852716.778,
+      "import": 230016765.706,
+      "import_yoy": 0.7,
+      "level": 272869482.484,
+      "yoy": 14.3
+    },
+    {
+      "ref_period": "2022-04",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 50945777.808,
+      "import": 222673885.74,
+      "import_yoy": 0.1,
+      "level": 273619663.548,
+      "yoy": 3.5
+    },
+    {
+      "ref_period": "2022-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": false,
+      "balance": 76111224.192,
+      "import": 227787340.073,
+      "import_yoy": 3.5,
+      "level": 303898564.265,
+      "yoy": 16.4
+    },
+    {
+      "ref_period": "2022-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 93306723.119,
+      "import": 230099919.235,
+      "import_yoy": 0.0,
+      "level": 323406642.354,
+      "yoy": 17.1
+    },
+    {
+      "ref_period": "2022-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": false,
+      "balance": 98239848.352,
+      "import": 229223343.707,
+      "import_yoy": 1.6,
+      "level": 327463192.059,
+      "yoy": 18.1
+    },
+    {
+      "ref_period": "2022-08",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": false,
+      "balance": 76994512.375,
+      "import": 233391984.436,
+      "import_yoy": 0.0,
+      "level": 310386496.811,
+      "yoy": 7.4
+    },
+    {
+      "ref_period": "2022-09",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": false,
+      "balance": 82150613.416,
+      "import": 236091997.731,
+      "import_yoy": 0.2,
+      "level": 318242611.147,
+      "yoy": 5.6
+    },
+    {
+      "ref_period": "2022-10",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": false,
+      "balance": 81707458.952,
+      "import": 211906418.319,
+      "import_yoy": -0.7,
+      "level": 293613877.271,
+      "yoy": -0.3
+    },
+    {
+      "ref_period": "2022-11",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": false,
+      "balance": 65784537.868,
+      "import": 224830774.515,
+      "import_yoy": -10.6,
+      "level": 290615312.383,
+      "yoy": -9.0
+    },
+    {
+      "ref_period": "2022-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": false,
+      "balance": 69007259.104,
+      "import": 227892723.782,
+      "import_yoy": -7.5,
+      "level": 296899982.886,
+      "yoy": -9.9
+    },
+    {
+      "ref_period": "2023-01",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 92197222.462,
+      "import": 192211278.657,
+      "import_yoy": -21.0,
+      "level": 284408501.119,
+      "yoy": -12.0
+    },
+    {
+      "ref_period": "2023-02",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 12019854.838,
+      "import": 196621069.936,
+      "import_yoy": 4.3,
+      "level": 208640924.774,
+      "yoy": -2.8
+    },
+    {
+      "ref_period": "2023-03",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 77073402.116,
+      "import": 225374623.435,
+      "import_yoy": -2.0,
+      "level": 302448025.551,
+      "yoy": 10.9
+    },
+    {
+      "ref_period": "2023-04",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 85047900.64,
+      "import": 203029291.081,
+      "import_yoy": -8.8,
+      "level": 288077191.721,
+      "yoy": 7.1
+    },
+    {
+      "ref_period": "2023-05",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 65151826.303,
+      "import": 215766730.015,
+      "import_yoy": -5.2,
+      "level": 280918556.318,
+      "yoy": -7.6
+    },
+    {
+      "ref_period": "2023-06",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 69558126.923,
+      "import": 213818538.203,
+      "import_yoy": -7.0,
+      "level": 283376665.126,
+      "yoy": -12.4
+    },
+    {
+      "ref_period": "2023-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 80373477.643,
+      "import": 201382521.006,
+      "import_yoy": -12.1,
+      "level": 281755998.649,
+      "yoy": -14.2
+    },
+    {
+      "ref_period": "2023-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 67218902.228,
+      "import": 216619904.704,
+      "import_yoy": -7.2,
+      "level": 283838806.932,
+      "yoy": -8.5
+    },
+    {
+      "ref_period": "2023-09",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 75119555.553,
+      "import": 221333257.262,
+      "import_yoy": -6.3,
+      "level": 296452812.815,
+      "yoy": -6.8
+    },
+    {
+      "ref_period": "2023-10",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 55862122.084,
+      "import": 218336260.192,
+      "import_yoy": 2.9,
+      "level": 274198382.276,
+      "yoy": -6.6
+    },
+    {
+      "ref_period": "2023-11",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 69065148.946,
+      "import": 223563544.516,
+      "import_yoy": -0.7,
+      "level": 292628693.462,
+      "yoy": 0.7
+    },
+    {
+      "ref_period": "2023-12",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 74727428.799,
+      "import": 228548798.415,
+      "import_yoy": 0.2,
+      "level": 303276227.214,
+      "yoy": 2.3
+    },
+    {
+      "ref_period": "2024-01",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 83694695.852,
+      "import": 222529355.712,
+      "import_yoy": 15.6,
+      "level": 306224051.564,
+      "yoy": 7.7
+    },
+    {
+      "ref_period": "2024-02",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 40983743.049,
+      "import": 180675326.347,
+      "import_yoy": -8.0,
+      "level": 221659069.396,
+      "yoy": 6.3
+    },
+    {
+      "ref_period": "2024-03",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 58577714.714,
+      "import": 220560451.794,
+      "import_yoy": -2.0,
+      "level": 279138166.508,
+      "yoy": -7.6
+    },
+    {
+      "ref_period": "2024-04",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 71879031.876,
+      "import": 219838254.643,
+      "import_yoy": 8.3,
+      "level": 291717286.519,
+      "yoy": 1.3
+    },
+    {
+      "ref_period": "2024-05",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 81396203.364,
+      "import": 220206909.909,
+      "import_yoy": 2.0,
+      "level": 301603113.273,
+      "yoy": 7.4
+    },
+    {
+      "ref_period": "2024-06",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 99037316.513,
+      "import": 208198436.869,
+      "import_yoy": -2.5,
+      "level": 307235753.382,
+      "yoy": 8.5
+    },
+    {
+      "ref_period": "2024-07",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 85479253.827,
+      "import": 214744461.409,
+      "import_yoy": 6.8,
+      "level": 300223715.236,
+      "yoy": 6.9
+    },
+    {
+      "ref_period": "2024-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 91552647.126,
+      "import": 216689661.262,
+      "import_yoy": 0.2,
+      "level": 308242308.388,
+      "yoy": 8.6
+    },
+    {
+      "ref_period": "2024-09",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 81757102.918,
+      "import": 221615361.041,
+      "import_yoy": 0.2,
+      "level": 303372463.959,
+      "yoy": 2.4
+    },
+    {
+      "ref_period": "2024-10",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 95716907.717,
+      "import": 213138567.625,
+      "import_yoy": -2.4,
+      "level": 308855475.342,
+      "yoy": 12.7
+    },
+    {
+      "ref_period": "2024-11",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 97326020.653,
+      "import": 214551373.611,
+      "import_yoy": -4.0,
+      "level": 311877394.264,
+      "yoy": 6.6
+    },
+    {
+      "ref_period": "2024-12",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 105175971.292,
+      "import": 230469913.179,
+      "import_yoy": 1.0,
+      "level": 335645884.471,
+      "yoy": 10.7
+    },
+    {
+      "ref_period": "2025-01",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 137897556.388,
+      "import": 186363961.759,
+      "import_yoy": -16.3,
+      "level": 324261518.147,
+      "yoy": 5.9
+    },
+    {
+      "ref_period": "2025-02",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 31183516.971,
+      "import": 183588743.465,
+      "import_yoy": 1.6,
+      "level": 214772260.436,
+      "yoy": -3.1
+    },
+    {
+      "ref_period": "2025-03",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 101894181.839,
+      "import": 211149437.569,
+      "import_yoy": -4.3,
+      "level": 313043619.408,
+      "yoy": 12.2
+    },
+    {
+      "ref_period": "2025-04",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 95860866.358,
+      "import": 219255205.886,
+      "import_yoy": -0.3,
+      "level": 315116072.244,
+      "yoy": 8.0
+    },
+    {
+      "ref_period": "2025-05",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 102665579.78,
+      "import": 212965532.244,
+      "import_yoy": -3.3,
+      "level": 315631112.024,
+      "yoy": 4.6
+    },
+    {
+      "ref_period": "2025-06",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 113771655.647,
+      "import": 210845682.351,
+      "import_yoy": 1.2,
+      "level": 324617337.998,
+      "yoy": 5.8
+    },
+    {
+      "ref_period": "2025-07",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 97372980.116,
+      "import": 223843274.221,
+      "import_yoy": 4.2,
+      "level": 321216254.337,
+      "yoy": 7.1
+    },
+    {
+      "ref_period": "2025-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 101005821.959,
+      "import": 220274908.744,
+      "import_yoy": 1.4,
+      "level": 321280730.703,
+      "yoy": 4.3
+    },
+    {
+      "ref_period": "2025-09",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 88722599.656,
+      "import": 239426216.34,
+      "import_yoy": 7.4,
+      "level": 328148815.996,
+      "yoy": 8.2
+    },
+    {
+      "ref_period": "2025-10",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 87998250.488,
+      "import": 216917342.259,
+      "import_yoy": 0.9,
+      "level": 304915592.747,
+      "yoy": -1.2
+    },
+    {
+      "ref_period": "2025-11",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 109857511.004,
+      "import": 220132915.061,
+      "import_yoy": 1.9,
+      "level": 329990426.065,
+      "yoy": 5.9
+    },
+    {
+      "ref_period": "2025-12",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 113597631.697,
+      "import": 243639967.977,
+      "import_yoy": 5.7,
+      "level": 357237599.674,
+      "yoy": 6.6
+    },
+    {
+      "ref_period": "2026-01",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": true,
+      "balance": 119899319.2,
+      "import": 236571762.202,
+      "import_yoy": 26.9,
+      "level": 356471081.402,
+      "yoy": 9.9
+    },
+    {
+      "ref_period": "2026-02",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": true,
+      "balance": 89193842.579,
+      "import": 210555384.909,
+      "import_yoy": 14.7,
+      "level": 299749227.488,
+      "yoy": 39.6
+    },
+    {
+      "ref_period": "2026-03",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": true,
+      "balance": 49713771.249,
+      "import": 271193303.763,
+      "import_yoy": 28.4,
+      "level": 320907075.012,
+      "yoy": 2.5
+    },
+    {
+      "ref_period": "2026-04",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": true,
+      "balance": 84176784.983,
+      "import": 274784490.506,
+      "import_yoy": 25.3,
+      "level": 358961275.489,
+      "yoy": 13.9
+    },
+    {
+      "ref_period": "2026-05",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 105370354.576,
+      "import": 271412239.613,
+      "import_yoy": 27.4,
+      "level": 376782594.189,
+      "yoy": 19.2
+    },
+    {
+      "ref_period": "2026-06",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 124956521.804,
+      "import": 286764037.625,
+      "import_yoy": 35.8,
+      "level": 411720559.429,
+      "yoy": 26.8
+    },
+    {
+      "ref_period": "2026-07",
+      "vintage_at": "2026-12-12T15:26:33+08:00",
+      "revised": true,
+      "balance": 112297314.924,
+      "import": 285514272.027,
+      "import_yoy": 27.6,
+      "level": 397811586.951,
+      "yoy": 23.8
+    },
+    {
+      "ref_period": "2026-08",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": true,
+      "balance": 118581764.824,
+      "import": 282781220.812,
+      "import_yoy": 28.4,
+      "level": 401362985.636,
+      "yoy": 24.9
+    },
+    {
+      "ref_period": "2026-09",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": true,
+      "balance": 133309911.39,
+      "import": 313934852.492,
+      "import_yoy": 31.1,
+      "level": 447244763.882,
+      "yoy": 36.3
+    },
+    {
+      "ref_period": "2026-10",
+      "vintage_at": "2026-11-20T22:07:45+08:00",
+      "revised": false,
+      "balance": 105277223.374,
+      "import": 307053049.439,
+      "import_yoy": 41.6,
+      "level": 412330272.813,
+      "yoy": 35.2
+    },
+    {
+      "ref_period": "2026-11",
+      "vintage_at": "2026-12-08T11:05:52+08:00",
+      "revised": false,
+      "balance": 117538770.569,
+      "import": 312187060.908,
+      "import_yoy": 41.8,
+      "level": 429725831.477,
+      "yoy": 30.2
+    }
+  ]
+}
